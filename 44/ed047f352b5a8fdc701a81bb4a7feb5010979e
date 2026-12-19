@@ -1,0 +1,22 @@
+index.html
+  s_86371c35cf65c3::t_d017edfea0e37a 127,203
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "44ed047f352b5a8fdc701a81bb4a7feb5010979e",
+  "prompts": {},
+  "sessions": {
+    "s_86371c35cf65c3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28f2c-88a7-7193-afaa-8bd0809b6b3f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "赞官 <zanguan.lwj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_d017edfea0e37a": 1
+  }
+}
